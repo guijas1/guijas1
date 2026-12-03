@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub metrics</title>
+  <desc id="desc">As métricas serão geradas automaticamente pelo GitHub Actions após configurar o token.</desc>
+  <rect width="900" height="180" rx="14" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="178" rx="13" fill="none" stroke="#30363d"/>
+  <circle cx="52" cy="52" r="7" fill="#6db33f"/>
+  <text x="76" y="58" fill="#e6edf3" font-family="Arial,sans-serif" font-size="23" font-weight="600">GitHub Metrics</text>
+  <text x="32" y="103" fill="#8b949e" font-family="Arial,sans-serif" font-size="16">Aguardando a primeira execução do workflow.</text>
+  <text x="32" y="132" fill="#8b949e" font-family="Arial,sans-serif" font-size="14">Configure o secret METRICS_TOKEN em Settings → Secrets and variables → Actions.</text>
+</svg>
