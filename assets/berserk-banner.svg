@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title"><title id="title">Guilherme Tavares — The Struggler — Java Backend Developer</title>
+<defs>
+<radialGradient id="sky" cx="78%" cy="43%" r="65%"><stop stop-color="#4b1117"/><stop offset=".53" stop-color="#1b1014"/><stop offset="1" stop-color="#09090b"/></radialGradient>
+<radialGradient id="halo"><stop offset=".56" stop-color="#a81924"/><stop offset=".69" stop-color="#df3b40" stop-opacity=".9"/><stop offset=".8" stop-color="#8b101a" stop-opacity=".4"/><stop offset="1" stop-color="#6b0911" stop-opacity="0"/></radialGradient>
+<pattern id="etch" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="#e0d8c8" stroke-opacity=".08" stroke-width=".7"/></pattern>
+<linearGradient id="steel"><stop stop-color="#aaa5a1"/><stop offset=".3" stop-color="#38383b"/><stop offset=".75" stop-color="#17171a"/><stop offset="1" stop-color="#77716e"/></linearGradient>
+<linearGradient id="fade"><stop stop-color="#09090b"/><stop offset=".68" stop-color="#09090b" stop-opacity=".92"/><stop offset="1" stop-color="#09090b" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="960" height="320" fill="url(#sky)"/>
+<circle cx="755" cy="142" r="155" fill="url(#halo)"><animate attributeName="opacity" values=".8;1;.8" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="755" cy="142" r="105" fill="#09090b" stroke="#cc2933" stroke-width="2"/>
+<g fill="none" stroke="#a9494a" opacity=".25"><circle cx="755" cy="142" r="117" stroke-dasharray="1 5"/><circle cx="755" cy="142" r="130" stroke-dasharray="25 10 4 15"/></g>
+<path d="M0 260L80 247 155 255 205 234 270 259 348 241 410 269 488 237 540 254 600 226 650 247 709 231 765 254 830 224 890 245 960 216V320H0Z" fill="#171215"/>
+<path d="M0 288L90 269 160 286 245 272 335 290 430 270 510 291 590 266 665 289 755 269 823 289 960 260V320H0Z" fill="#0a090b"/>
+<g stroke="#9b6563" stroke-width=".8" opacity=".23"><path d="M520 230l10 -8"/><path d="M538 247l17 -21"/><path d="M556 264l24 -12"/><path d="M574 243l11 -25"/><path d="M592 260l18 -16"/><path d="M610 239l25 -29"/><path d="M628 256l12 -20"/><path d="M646 235l19 -11"/><path d="M664 252l26 -24"/><path d="M682 231l13 -15"/><path d="M700 248l20 -28"/><path d="M718 265l27 -19"/><path d="M736 244l14 -10"/><path d="M754 261l21 -23"/><path d="M772 240l28 -14"/><path d="M790 257l15 -27"/><path d="M808 236l22 -18"/><path d="M826 253l29 -9"/><path d="M844 232l16 -22"/><path d="M862 249l23 -13"/><path d="M880 266l10 -26"/><path d="M898 245l17 -17"/><path d="M916 262l24 -8"/><path d="M934 241l11 -21"/></g>
+<!-- Original dark-fantasy wanderer silhouette -->
+<g stroke-linejoin="round">
+<path d="M724 184L662 32 645 21 642 48 703 197Z" fill="url(#steel)" stroke="#8c8580" stroke-width="1.4"/>
+<path d="M645 32L708 185" stroke="#b6aca5" stroke-opacity=".5"/>
+<path d="M690 192l37-17 4 6-37 18zM708 187l13 30 6-3-13-30z" fill="#423b3a" stroke="#8b7770"/>
+<path d="M743 118l-7-9 2-17 8-11 6 4 7-8 5 7 10 1 7 12-3 18-8 10-1 10-24 3-4-10z" fill="#08080a" stroke="#59494b"/>
+<path d="M747 134l-24 9-17 30-15 46-29 79 48-21 19 12 18-17 24 18 14-11 47 16-26-76-8-55-25-29z" fill="#09090b" stroke="#5e4447" stroke-width="1.6"/>
+<path d="M743 144l-16 18-13 56-26 62M766 143l24 31 11 61 17 45M752 168l-5 93-10 21M771 170l12 97" fill="none" stroke="#75615e" stroke-opacity=".38" stroke-width="1.5"/>
+<path d="M722 143l21-9 18 12 16-12 20 14-11 18-25 6-27-7z" fill="#252225" stroke="#786365" stroke-width="1"/>
+<path d="M741 104l11-3M767 102l8 2" stroke="#a89a90" stroke-opacity=".5"/>
+</g>
+<g fill="#e74b42"><circle cx="525" cy="30" r="0.8" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="4s" begin="-0s" repeatCount="indefinite"/></circle><circle cx="608" cy="73" r="1.15" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="5s" begin="-1s" repeatCount="indefinite"/></circle><circle cx="691" cy="116" r="1.5" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="6s" begin="-2s" repeatCount="indefinite"/></circle><circle cx="774" cy="159" r="0.8" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="7s" begin="-3s" repeatCount="indefinite"/></circle><circle cx="857" cy="202" r="1.15" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="8s" begin="-0s" repeatCount="indefinite"/></circle><circle cx="940" cy="245" r="1.5" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="4s" begin="-1s" repeatCount="indefinite"/></circle><circle cx="603" cy="288" r="0.8" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="5s" begin="-2s" repeatCount="indefinite"/></circle><circle cx="686" cy="71" r="1.15" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="6s" begin="-3s" repeatCount="indefinite"/></circle><circle cx="769" cy="114" r="1.5" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="7s" begin="-0s" repeatCount="indefinite"/></circle><circle cx="852" cy="157" r="0.8" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="8s" begin="-1s" repeatCount="indefinite"/></circle><circle cx="935" cy="200" r="1.15" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="4s" begin="-2s" repeatCount="indefinite"/></circle><circle cx="598" cy="243" r="1.5" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="5s" begin="-3s" repeatCount="indefinite"/></circle><circle cx="681" cy="286" r="0.8" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="6s" begin="-0s" repeatCount="indefinite"/></circle><circle cx="764" cy="69" r="1.15" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="7s" begin="-1s" repeatCount="indefinite"/></circle><circle cx="847" cy="112" r="1.5" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="8s" begin="-2s" repeatCount="indefinite"/></circle><circle cx="930" cy="155" r="0.8" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="4s" begin="-3s" repeatCount="indefinite"/></circle><circle cx="593" cy="198" r="1.15" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="5s" begin="-0s" repeatCount="indefinite"/></circle><circle cx="676" cy="241" r="1.5" opacity=".35"><animate attributeName="opacity" values=".15;.75;.15" dur="6s" begin="-1s" repeatCount="indefinite"/></circle></g>
+<rect width="960" height="320" fill="url(#etch)"/>
+<rect width="680" height="320" fill="url(#fade)"/>
+<rect x="12" y="12" width="936" height="296" fill="none" stroke="#6d3c40" stroke-width="1"/>
+<path d="M12 38V12H38M922 12H948V38M12 282V308H38M922 308H948V282" fill="none" stroke="#b77870" stroke-width="2"/>
+<g transform="translate(44 42)" stroke="#c2333b" stroke-width="2.8" fill="none"><path d="M14 0v48M0 2l14 13L28 2M0 16l14 13 14-13M3 38l11-12 11 12"/></g>
+<text x="88" y="60" font-family="monospace" font-size="12" letter-spacing="5" fill="#b87a77">THE STRUGGLER</text>
+<text x="42" y="132" font-family="Georgia,serif" font-size="49" font-weight="bold" fill="#e8e0d3">Guilherme Tavares</text>
+<path d="M44 150H481" stroke="#98323a"/>
+<text x="44" y="180" font-family="monospace" font-size="17" letter-spacing="1.3" fill="#d0c5b8">JAVA / BACKEND DEVELOPER</text>
+<text x="44" y="222" font-family="Georgia,serif" font-size="20" font-style="italic" fill="#c28b86">Beyond the Eclipse.</text>
+<text x="44" y="282" font-family="monospace" font-size="11" letter-spacing="2.2" fill="#a59a90">GUIJAS1  /  RIO DE JANEIRO, BR</text>
+</svg>
