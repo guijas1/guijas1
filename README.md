@@ -1,28 +1,28 @@
-![](https://komarev.com/ghpvc/?username=guijas1&color=006bed)
+![Visitas ao perfil](https://komarev.com/ghpvc/?username=guijas1&color=006bed)
 
-# 👋 Hey, I'm Guilherme!
+# 👋 Olá, sou o Guilherme!
 
-Sou desenvolvedor back-end fanático por transformar ideias em soluções reais. Tenho experiência com **Java (Spring Boot)**, **Python** e **MySQL**, com foco em APIs REST, automações e integração de serviços.
+Sou desenvolvedor back-end com foco em **Java e Spring Boot**, **Python**, APIs REST e integração de serviços. Trabalho com MySQL e PostgreSQL e uso automação para simplificar rotinas como o processamento de chamados e o envio de arquivos para o AWS S3.
 
-Atualmente curso **Engenharia da Computação** e busco constantemente evoluir como profissional, explorando todo ecossistema Java.
+Curso **Engenharia da Computação** na Universidade Veiga de Almeida (UVA), com previsão de conclusão em 2027. Gosto de compartilhar conhecimento e escrever código fácil de testar e manter.
 
 ---
 
-## 🚀 Sobre mim
+## 🚀 Projetos recentes
 
-- 🎓 Estudante de Engenharia da Computação na Universidade Veiga de Almeida (UVA) — previsão de conclusão: 2027
-- 👨‍💻 Já atuei com automações em Python, upload seguro de arquivos para AWS S3 e consumo de APIs REST
-- 🔧 Familiarizado com Git, Docker, metodologias ágeis e CI/CD com GitHub Actions
-- 💬 Gosto de aprender, compartilhar conhecimento e escrever código limpo e testável
+- **SUR** — back-end da plataforma interna de agendamentos e rollouts. A API REST em Java e Spring Boot usa MySQL e Flyway e gerencia agendamentos, anexos, notificações e registros de auditoria.
+- **sur-connect-hub** — front-end do SUR, integrado à API para gerenciar agendamentos, rollouts e colaboradores. Inclui importação de agendamentos por planilha e consulta de auditorias.
+- **Automação interna de chamados** — ferramenta para processar chamados em lote a partir de uma lista em CSV, com modo de conferência e registro das execuções.
+- **SmartAir** — API em Python que recebe e valida leituras de sensores ESP32, com dashboard em Streamlit para acompanhar tendências e alertas. [Repositório](https://github.com/guijas1/SE-backend)
+- **Reader Assistant** — biblioteca virtual para importar livros em PDF e acompanhar o progresso de leitura, feita com Java, Spring Boot e PostgreSQL. [Repositório](https://github.com/guijas1/Biblioteca-virtual)
 
 ---
 
 ## 📚 Atualmente estudando
 
-- Java avançado e padrões de projeto (Design Patterns)
-- Docker
-- Arquitetura de software e testes automatizados (TDD)
-- Mesangerias (KAFKA e Rabbit MQ)
+- Java avançado, padrões de projeto e arquitetura de software
+- Docker e testes automatizados com TDD
+- Mensageria com Apache Kafka e RabbitMQ
 
 ---
 
@@ -36,13 +36,14 @@ Atualmente curso **Engenharia da Computação** e busco constantemente evoluir c
 
 ## 🛠️ Tecnologias & Ferramentas
 
-**Linguagens e frameworks**
+**Linguagens, frameworks e bancos de dados**
 
 ![Java](https://img.shields.io/badge/-Java-333333?style=flat&logo=Java&logoColor=007396)
 ![Spring Boot](https://img.shields.io/badge/-Spring%20Boot-333333?style=flat&logo=spring-boot)
 ![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
 ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
 ![Angular](https://img.shields.io/badge/-Angular-333333?style=flat&logo=angular)
 
 **DevOps & Infraestrutura**
@@ -63,10 +64,10 @@ Atualmente curso **Engenharia da Computação** e busco constantemente evoluir c
 
 ---
 
-## 📊 GitHub Stats
+## 📊 Estatísticas do GitHub
 
 <a href="https://github.com/guijas1">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=guijas1&theme=dracula&show_icons=true" />
+  <img height="180" alt="Estatísticas do perfil de Guilherme no GitHub" src="https://github-readme-stats.vercel.app/api?username=guijas1&theme=dracula&show_icons=true" />
 </a>
 
 ---
