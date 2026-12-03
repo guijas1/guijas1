@@ -12,8 +12,6 @@ Sou desenvolvedor backend e estudante de Engenharia da Computação na Universid
 
 Tenho trabalhado principalmente com Java, Spring Boot e desenvolvimento de APIs. Também gosto de explorar integrações entre sistemas e automações — especialmente quando dá para transformar uma rotina manual em algo mais simples e confiável.
 
-Fora do código, provavelmente estou na praia.
-
 [LinkedIn](https://www.linkedin.com/in/guilherme-tavares-guijas/) · [E-mail](mailto:guilherme.tavares20@outlook.com) · [Repositórios](https://github.com/guijas1?tab=repositories)
 
 ---
