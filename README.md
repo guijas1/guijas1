@@ -37,7 +37,7 @@ Tenho trabalhado principalmente com Java, Spring Boot e desenvolvimento de APIs.
 
 ### GitHub em atividade
 
-<img src="./assets/metrics.svg" alt="Estatísticas e atividade do GitHub" width="100%"/>
+<img src="https://raw.githubusercontent.com/guijas1/guijas1/main/assets/metrics.svg?v=2" alt="Estatísticas e atividade do GitHub" width="100%"/>
 
 ### Atualmente estudando
 
