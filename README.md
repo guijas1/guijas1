@@ -64,11 +64,13 @@ Curso **Engenharia da Computação** na Universidade Veiga de Almeida (UVA), com
 
 ---
 
-## 📊 Estatísticas do GitHub
+## 📊 GitHub em números
 
-<a href="https://github.com/guijas1">
-  <img height="180" alt="Estatísticas do perfil de Guilherme no GitHub" src="https://github-readme-stats.vercel.app/api?username=guijas1&theme=dracula&show_icons=true" />
-</a>
+[![Painel do GitHub com 36 repositórios públicos próprios e não arquivados, dos quais 18 têm Java como linguagem principal](assets/github-metrics.svg)](https://github.com/guijas1?tab=repositories)
+
+**Java em destaque** · [Reader Assistant](https://github.com/guijas1/Biblioteca-virtual) para acompanhamento de leitura com Spring Boot e PostgreSQL, [EncurtadorUrl](https://github.com/guijas1/EncurtadorUrl) para explorar redirecionamento de links com Spring Boot e [pplapi-quarkus](https://github.com/guijas1/pplapi-quarkus) para explorar APIs com Quarkus.
+
+Dados da API do GitHub em 2 de dezembro de 2026. A contagem usa a linguagem principal de cada repositório e inclui os repositórios públicos próprios que estavam ativos nessa data.
 
 ---
 
